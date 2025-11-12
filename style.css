@@ -1,0 +1,34 @@
+table{
+    border-collapse: collapse;
+    margin: auto;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+
+}
+caption{
+    font-size: x-large;
+    background-color: rgb(28, 58, 122);
+    color: white;
+    border-left: 2px solid black;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+}
+th{
+    text-align: left;
+    width: 190px;
+}
+td{
+    text-align: right;
+    width: 50px;
+}
+tfoot{
+    border-top: 1px solid black;
+}
+thead{
+    background-color: lightblue;
+    
+}
+thead td{
+    font-size: large;
+}
